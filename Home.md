@@ -1,0 +1,6 @@
+Welcome to the Underwater-ROV wiki!
+This project aims to build an underwater ROV which is at par with the others we have seen online like Deep Trekker and Video Ray. At present we want to focus on just one object of monitoring coral reefs. For that, we are planning to visit institutions in India like NIO, Goa and NIOT and learn a thing or two about the methods used presently and how to improve them or make them more efficient.  
+
+This project is in response to the deteriorating conditions of corals and researchers still relying on snorkeling for collecting important data. By now, we have established that snorkeling activities cause damage to the coral reefs and are very inefficient in surveying the entire reef.
+
+The project is still in research stage. We have however successfully designed our own Underwater ROV which can be used up to depths of 10 m. Our ROV uses six BLDC motors and has four degrees of freedom (3 axis movement + yaw). It is positively buoyant and stable underwater. We use a CAT 5 ethernet for data communication. For control system we use visual navigation and we have set-up Raspberry Pi using Python. The water connectors are DIY models and though they are functional they can't be relied up on.
